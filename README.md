@@ -157,12 +157,6 @@ jupyter notebook heart_disease.ipynb
 - **Machine learning:** scikit-learn
 - **Environment:** Jupyter Notebook, VS Code
 
-## 👤 Author
-**aghamohammadrafipardis-tech**
-Computer Engineering student, aiming at medical computer vision and AI.
-
-🔗 [GitHub](https://github.com/aghamohammadrafipardis-tech)
-
 ---
 
 <p align="center">⭐ If you found this project useful, consider giving it a star!</p>
