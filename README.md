@@ -310,7 +310,7 @@ Open `heart_disease.ipynb` and run the notebook cells sequentially to reproduce 
 
 ## 👩‍💻 Author
 
-**Pardis Aghamohammadrafipardis**
+**Pardis Aghamohammadrafi**
 
 ---
 
